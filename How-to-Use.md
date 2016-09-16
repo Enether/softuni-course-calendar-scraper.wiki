@@ -3,7 +3,7 @@ Prerequisites: Python 3.5.2++, oauth2client, httplib2, apiclient
 Installing Python on Windows: https://docs.python.org/3/using/windows.html
 Make sure to cover point 3.3 on the article above!
 
-Installing1.  the other preqrequisites: Open a cmd/terminal and type each of the following:
+Installing the other preqrequisites: Open a cmd/terminal and type each of the following:
 `pip install oauth2client` `pip install httplib2` `pip install apiclient`
 
 
