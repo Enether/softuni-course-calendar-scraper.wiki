@@ -11,7 +11,7 @@ Installing the other preqrequisites: Open a cmd/terminal and type each of the fo
 
 2.Navigate to the folder that you have downloaded this program in.
 
-3.If you're on Windows platform, type `chcp 65001`. This will enable your console to display Bulgarian text.
+3.If you're on Windows, type `chcp 65001`. This will enable your console to display Bulgarian text.
 
 4.Type `python sccs.py COURSE_URL` where COURSE_URL is the link to your course. For example: https://softuni.bg/trainings/1374/c-sharp-advanced-oop-july-2016. It is important you link the whole thing, otherwise the program will not work.
 
